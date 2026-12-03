@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://nada-delta-topaz.vercel.app/sitemap.xml
